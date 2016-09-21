@@ -1,4 +1,4 @@
-component [supplier code] <link to datasheet>
+component [supplier code] < link to datasheet >
 
 * SI5351A (10msop) [] <>
 * TCXO Oscillators 26MHz 1.8Volts [] < http://www.mouser.com/ds/2/40/kt2520_gps_e-532483.pdf >
