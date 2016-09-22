@@ -11,5 +11,6 @@ component - link.to/supplier - link.to/datasheet
 * 14 V TVS diode (for DC input) | [824520141](http://www.mouser.fi/ProductDetail/Wurth-Electronics/824520141/?qs=sGAEpiMZZMuNo3spt1BaV4uTWhfHjeFVpwUD1e0I4xo%252bp%2fXeLajvXQ%3d%3d) | [datasheet](http://www.mouser.com/ds/2/445/824520141-952986.pdf)
 * 3.3 V TVS diode (for Vlogic) | [MSP3V3-M3/89A](http://www.mouser.fi/ProductDetail/Vishay-Semiconductors/MSP3V3-M3-89A/?qs=sGAEpiMZZMuNo3spt1BaV3%252bG%252buvRB2f1auRxFi2OYS8%3d) | [datasheet](http://www.mouser.com/ds/2/427/msp3v3-241395.pdf)
 * switch for mixer | [SN74LVC1G3157DBVR](http://www.mouser.fi/ProductDetail/Texas-Instruments/SN74LVC1G3157DBVR/?qs=sGAEpiMZZMutXGli8Ay4kKh1rRRsc1%2fsF%2fmFoTBvGDo%3d) | [datasheet](http://www.ti.com/lit/gpn/sn74lvc1g3157)
+* rx chain filter inductor | [LB2518T471K](http://www.mouser.fi/search/ProductDetail.aspx?R=0virtualkey0virtualkeyLB2518T471K) | [datasheet](http://www.mouser.com/ds/2/396/wound01_e-2347.pdf)
 
 * dummy | [part-no]() | [datasheet]()
