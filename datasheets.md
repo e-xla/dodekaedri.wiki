@@ -4,7 +4,10 @@ component - link.to/supplier - link.to/datasheet
 * TCXO Oscillators 26MHz 1.8Volts | [KT2520K26000ZAW18TAS](http://www.mouser.fi/ProductDetail/AVX/KT2520K26000ZAW18TAS/?qs=%2fha2pyFadujDv%252bfAQESNSoM0i%2fctgdlszRk0iQ7Slwt17gqt3H1%2fcfVhLKbfwNAT) | [datasheet](http://www.mouser.com/ds/2/40/kt2520_gps_e-532483.pdf)
 * LDO1.8V | [MIC5365-1.8YD5-TR](http://www.mouser.fi/ProductDetail/Microchip/MIC5365-18YD5-TR/?qs=%2fha2pyFaduhdZZHUKUk7YeXPn%252bpFjbT4MN4cW%2fJowGj%2fD8no%2fRqk3MuXDB%252bshwW0) | [datasheet](http://www.mouser.com/ds/2/268/mic5365-779177.pdf)
 * switching regulator | [NCP3170ADR2G](http://www.mouser.fi/ProductDetail/ON-Semiconductor/NCP3170ADR2G/?qs=sGAEpiMZZMtitjHzVIkrqdDaYKuB%2f%2fyYdVmWCIq917I%3d) | [datasheet](http://www.mouser.com/ds/2/308/NCP3170-D-245060.pdf)
-* ferrite bead | [2508056007Y3](http://www.mouser.fi/ProductDetail/ON-Semiconductor/NCP3170ADR2G/?qs=sGAEpiMZZMtitjHzVIkrqdDaYKuB%2f%2fyYdVmWCIq917I%3d) | [datasheet]()
+* audio ADC and DAC | [WM8731SEDS/V](http://www.mouser.fi/search/ProductDetail.aspx?R=0virtualkey0virtualkeyWM8731SEDS-V/) | [datasheet](http://www.mouser.com/ds/2/76/WM8731_v4.9-532414.pdf)
+* low-noise opamp | [TL972IDR](http://www.mouser.fi/search/ProductDetail.aspx?R=0virtualkey0virtualkeyTL972IDR) | [datasheet](http://www.ti.com/lit/gpn/tl972)
+
+* ferrite bead | [2508056007Y3](http://www.mouser.fi/ProductDetail/Fair-Rite/2508056007Y3/?qs=%2fha2pyFaduhNuCnEua9WeoPZaEdHVbvRaUAYMSgdp9QYkasAGrYBkw%3d%3d) | [datasheet](http://www.fair-rite.com/product/chip-beads-2508056007y3/)
 * 14 V TVS diode (for DC input) | [824520141](http://www.mouser.fi/ProductDetail/Wurth-Electronics/824520141/?qs=sGAEpiMZZMuNo3spt1BaV4uTWhfHjeFVpwUD1e0I4xo%252bp%2fXeLajvXQ%3d%3d) | [datasheet](http://www.mouser.com/ds/2/445/824520141-952986.pdf)
 * 3.3 V TVS diode (for Vlogic) | [MSP3V3-M3/89A](http://www.mouser.fi/ProductDetail/Vishay-Semiconductors/MSP3V3-M3-89A/?qs=sGAEpiMZZMuNo3spt1BaV3%252bG%252buvRB2f1auRxFi2OYS8%3d) | [datasheet](http://www.mouser.com/ds/2/427/msp3v3-241395.pdf)
 
