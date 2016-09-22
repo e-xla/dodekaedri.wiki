@@ -5,5 +5,7 @@ component - link.to/supplier - link.to/datasheet
 * LDO1.8V | [MIC5365-1.8YD5-TR](http://www.mouser.fi/ProductDetail/Microchip/MIC5365-18YD5-TR/?qs=%2fha2pyFaduhdZZHUKUk7YeXPn%252bpFjbT4MN4cW%2fJowGj%2fD8no%2fRqk3MuXDB%252bshwW0) | [datasheet](http://www.mouser.com/ds/2/268/mic5365-779177.pdf)
 * hakkuri | [NCP3170ADR2G](http://www.mouser.fi/ProductDetail/ON-Semiconductor/NCP3170ADR2G/?qs=sGAEpiMZZMtitjHzVIkrqdDaYKuB%2f%2fyYdVmWCIq917I%3d) | [datasheet](http://www.mouser.com/ds/2/308/NCP3170-D-245060.pdf)
 * ferrite bead | [2508056007Y3](http://www.mouser.fi/ProductDetail/ON-Semiconductor/NCP3170ADR2G/?qs=sGAEpiMZZMtitjHzVIkrqdDaYKuB%2f%2fyYdVmWCIq917I%3d) | [datasheet]()
+* 14 V TVS diode (for DC input) | [824520141](http://www.mouser.fi/ProductDetail/Wurth-Electronics/824520141/?qs=sGAEpiMZZMuNo3spt1BaV4uTWhfHjeFVpwUD1e0I4xo%252bp%2fXeLajvXQ%3d%3d) | [datasheet](http://www.mouser.com/ds/2/445/824520141-952986.pdf)
+* 3.3 V TVS diode (for Vlogic) | [MSP3V3-M3/89A](http://www.mouser.fi/ProductDetail/Vishay-Semiconductors/MSP3V3-M3-89A/?qs=sGAEpiMZZMuNo3spt1BaV3%252bG%252buvRB2f1auRxFi2OYS8%3d) | [datasheet](http://www.mouser.com/ds/2/427/msp3v3-241395.pdf)
 
 * dummy | [part-no]() | [datasheet]()
