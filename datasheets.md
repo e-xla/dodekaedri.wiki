@@ -12,5 +12,6 @@ component - link.to/supplier - link.to/datasheet
 * 3.3 V TVS diode (for Vlogic) | [MSP3V3-M3/89A](http://www.mouser.fi/ProductDetail/Vishay-Semiconductors/MSP3V3-M3-89A/?qs=sGAEpiMZZMuNo3spt1BaV3%252bG%252buvRB2f1auRxFi2OYS8%3d) | [datasheet](http://www.mouser.com/ds/2/427/msp3v3-241395.pdf)
 * switch for mixer | [SN74LVC1G3157DBVR](http://www.mouser.fi/ProductDetail/Texas-Instruments/SN74LVC1G3157DBVR/?qs=sGAEpiMZZMutXGli8Ay4kKh1rRRsc1%2fsF%2fmFoTBvGDo%3d) | [datasheet](http://www.ti.com/lit/gpn/sn74lvc1g3157)
 * rx chain filter inductor | [LB2518T471K](http://www.mouser.fi/search/ProductDetail.aspx?R=0virtualkey0virtualkeyLB2518T471K) | [datasheet](http://www.mouser.com/ds/2/396/wound01_e-2347.pdf)
+* microcontroller | [STM32F401RE](http://www.mouser.fi/ProductDetail/STMicroelectronics/STM32F401RET6/?qs=sGAEpiMZZMvfFCidbTccA5nGvJbpOCrApm%2f8pNu4ZCU%3d) | [datasheet](http://www.st.com/resource/en/datasheet/stm32f401re.pdf)
 
 * dummy | [part-no]() | [datasheet]()
