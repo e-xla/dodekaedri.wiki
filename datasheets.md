@@ -15,5 +15,7 @@ component - link.to/supplier - link.to/datasheet
 * microcontroller | [STM32F401RE](http://www.mouser.fi/ProductDetail/STMicroelectronics/STM32F401RET6/?qs=sGAEpiMZZMvfFCidbTccA5nGvJbpOCrApm%2f8pNu4ZCU%3d) | [datasheet](http://www.st.com/resource/en/datasheet/stm32f401re.pdf)
 * TRRS-jack | [SJ-43515TS](http://www.mouser.fi/ProductDetail/CUI/SJ-43515TS/?qs=sGAEpiMZZMv0W4pxf2HiVz9SCMkER55fjoOcsJBocr%2fAUgQ0cKUJEA%3d%3d) | [datasheet](http://www.mouser.com/ds/2/670/sj-4351x-535159.pdf)
 * TRS-jack | [SJ1-3523N](http://www.mouser.fi/ProductDetail/CUI/SJ1-3523N/?qs=sGAEpiMZZMv0W4pxf2HiVz9SCMkER55fvvM0AuwAjn1BQbOCaI7T0g%3d%3d) | [datasheet](http://www.mouser.com/ds/2/670/sj1-352xn-series-535548.pdf)
+* knob | [11K5014-KCNG](http://www.mouser.fi/ProductDetail/Grayhill/11K5014-KCNG/?qs=sGAEpiMZZMuiwDVLTMm01f8tgPGvZu9p3dTwIbO1uAA%3d) | [datasheet](http://www.mouser.com/ds/2/626/knobs-335523.pdf)
+* encoder /w switch | [EN12-HS22AF20](http://www.mouser.fi/ProductDetail/BI-Technologies-TT-Electronics/EN12-HS22AF20/?qs=sGAEpiMZZMsWp46O%252bq11WbGEHbnJMcmQ6Nyfvf5pvPk%3d) | [datasheet](http://www.mouser.com/ds/2/414/en12-19593.pdf)
 
 * dummy | [part-no]() | [datasheet]()
