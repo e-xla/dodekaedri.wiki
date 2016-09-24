@@ -14,5 +14,6 @@ component - link.to/supplier - link.to/datasheet
 * rx chain filter inductor | [LB2518T471K](http://www.mouser.fi/search/ProductDetail.aspx?R=0virtualkey0virtualkeyLB2518T471K) | [datasheet](http://www.mouser.com/ds/2/396/wound01_e-2347.pdf)
 * microcontroller | [STM32F401RE](http://www.mouser.fi/ProductDetail/STMicroelectronics/STM32F401RET6/?qs=sGAEpiMZZMvfFCidbTccA5nGvJbpOCrApm%2f8pNu4ZCU%3d) | [datasheet](http://www.st.com/resource/en/datasheet/stm32f401re.pdf)
 * TRRS-jack | [SJ-43515TS](http://www.mouser.fi/ProductDetail/CUI/SJ-43515TS/?qs=sGAEpiMZZMv0W4pxf2HiVz9SCMkER55fjoOcsJBocr%2fAUgQ0cKUJEA%3d%3d) | [datasheet](http://www.mouser.com/ds/2/670/sj-4351x-535159.pdf)
+* TRS-jack | [SJ1-3523N](http://www.mouser.fi/ProductDetail/CUI/SJ1-3523N/?qs=sGAEpiMZZMv0W4pxf2HiVz9SCMkER55fvvM0AuwAjn1BQbOCaI7T0g%3d%3d) | [datasheet](http://www.mouser.com/ds/2/670/sj1-352xn-series-535548.pdf)
 
 * dummy | [part-no]() | [datasheet]()
