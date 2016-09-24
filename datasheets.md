@@ -13,5 +13,6 @@ component - link.to/supplier - link.to/datasheet
 * switch for mixer | [SN74LVC1G3157DBVR](http://www.mouser.fi/ProductDetail/Texas-Instruments/SN74LVC1G3157DBVR/?qs=sGAEpiMZZMutXGli8Ay4kKh1rRRsc1%2fsF%2fmFoTBvGDo%3d) | [datasheet](http://www.ti.com/lit/gpn/sn74lvc1g3157)
 * rx chain filter inductor | [LB2518T471K](http://www.mouser.fi/search/ProductDetail.aspx?R=0virtualkey0virtualkeyLB2518T471K) | [datasheet](http://www.mouser.com/ds/2/396/wound01_e-2347.pdf)
 * microcontroller | [STM32F401RE](http://www.mouser.fi/ProductDetail/STMicroelectronics/STM32F401RET6/?qs=sGAEpiMZZMvfFCidbTccA5nGvJbpOCrApm%2f8pNu4ZCU%3d) | [datasheet](http://www.st.com/resource/en/datasheet/stm32f401re.pdf)
+* TRRS-jack | [SJ-43515TS](http://www.mouser.fi/ProductDetail/CUI/SJ-43515TS/?qs=sGAEpiMZZMv0W4pxf2HiVz9SCMkER55fjoOcsJBocr%2fAUgQ0cKUJEA%3d%3d) | [datasheet](http://www.mouser.com/ds/2/670/sj-4351x-535159.pdf)
 
 * dummy | [part-no]() | [datasheet]()
