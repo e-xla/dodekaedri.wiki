@@ -18,6 +18,6 @@ component - link.to/supplier - link.to/datasheet
 * knob | [11K5014-KCNG](http://www.mouser.fi/ProductDetail/Grayhill/11K5014-KCNG/?qs=sGAEpiMZZMuiwDVLTMm01f8tgPGvZu9p3dTwIbO1uAA%3d) | [datasheet](http://www.mouser.com/ds/2/626/knobs-335523.pdf)
 * encoder /w switch | [EN12-HS22AF20](http://www.mouser.fi/ProductDetail/BI-Technologies-TT-Electronics/EN12-HS22AF20/?qs=sGAEpiMZZMsWp46O%252bq11WbGEHbnJMcmQ6Nyfvf5pvPk%3d) | [datasheet](http://www.mouser.com/ds/2/414/en12-19593.pdf)
 * new schottky | [BAT54SLT1G](http://www.mouser.fi/ProductDetail/ON-Semiconductor/BAT54SLT1G/?qs=sGAEpiMZZMtQ8nqTKtFS%2fCKUxMvjsmGzmkUbaMfK3Po%3d) | [datasheet](http://www.mouser.com/ds/2/308/BAT54SLT1-D-103997.pdf)
-* 10µF ceramic all-around | [0805YD106KAT2A](http://www.mouser.fi/ProductDetail/AVX/0805YD106KAT2A/?qs=sGAEpiMZZMsh%252b1woXyUXjwSzqOcIa2sM%252bScaRtZGCJQ%3d) | [datasheet]|(http://www.mouser.com/ds/2/40/cx5r-776519.pdf)
+* 10µF ceramic all-around | [0805YD106KAT2A](http://www.mouser.fi/ProductDetail/AVX/0805YD106KAT2A/?qs=sGAEpiMZZMsh%252b1woXyUXjwSzqOcIa2sM%252bScaRtZGCJQ%3d) | [datasheet](http://www.mouser.com/ds/2/40/cx5r-776519.pdf)
 
 * dummy | [part-no]() | [datasheet]()
