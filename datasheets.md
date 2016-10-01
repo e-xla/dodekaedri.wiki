@@ -29,4 +29,7 @@ TCMBD914
 * P-channel mosfet | [BSS84](http://www.mouser.fi/ProductDetail/Infineon-Technologies/BSS84PH6433XTMA1/?qs=sGAEpiMZZMshyDBzk1%2fWi11N4aCAhPqHIXRjbjrtKOs%3d) | [datasheet](http://www.mouser.com/ds/2/196/BSS84P_Rev2.7[1]-253492.pdf)
 * power connector | [PJ-002A](http://www.mouser.fi/ProductDetail/CUI/PJ-002A/?qs=sGAEpiMZZMtnOp%252bbbqA009lE0K0K%252bPZG2QVJBnTYzD7iI5phK0TG6w%3d%3d) | [datasheet](http://www.mouser.com/ds/2/670/pj-002a-515880.pdf)
 
+* 100 µH inductor for PSU | [ASPI-4030S-101M-T](http://www.mouser.fi/ProductDetail/ABRACON/ASPI-4030S-101M-T/?qs=sGAEpiMZZMsg%252by3WlYCkU2vsZPp70J0a17gKGh%252bzufQ%3d) | [datasheet](http://www.mouser.com/ds/2/3/ASPI-4030S-253675.pdf)
+* 470 µH inductor for IF filters | [LB2518T471K](http://www.mouser.fi/search/ProductDetail.aspx?R=0virtualkey0virtualkeyLB2518T471K) | [datasheet](http://www.mouser.com/ds/2/396/wound01_e-2347.pdf)
+
 * dummy | [part-no]() | [datasheet]()
