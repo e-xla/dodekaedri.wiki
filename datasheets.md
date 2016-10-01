@@ -27,5 +27,6 @@ TCMBD914
 
 * 10µF ceramic all-around | [GRM21BR61E106KA73L](http://www.mouser.fi/ProductDetail/Murata-Electronics/GRM21BR61E106KA73L/?qs=sGAEpiMZZMvsSlwiRhF8qny1bmECFFDfjkSsBSZ6lqI%3d) | [datasheet](http://www.mouser.com/ds/2/281/c02e-2905.pdf)
 * P-channel mosfet | [BSS84](http://www.mouser.fi/ProductDetail/Infineon-Technologies/BSS84PH6433XTMA1/?qs=sGAEpiMZZMshyDBzk1%2fWi11N4aCAhPqHIXRjbjrtKOs%3d) | [datasheet](www.mouser.com/ds/2/196/BSS84P_Rev2.7[1]-253492.pdf)
+* power connector | [PJ-002A](http://www.mouser.fi/ProductDetail/CUI/PJ-002A/?qs=sGAEpiMZZMtnOp%252bbbqA009lE0K0K%252bPZG2QVJBnTYzD7iI5phK0TG6w%3d%3d) | [datasheet](http://www.mouser.com/ds/2/670/pj-002a-515880.pdf)
 
 * dummy | [part-no]() | [datasheet]()
