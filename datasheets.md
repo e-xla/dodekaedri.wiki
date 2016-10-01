@@ -19,5 +19,6 @@ component - link.to/supplier - link.to/datasheet
 * encoder /w switch | [EN12-HS22AF20](http://www.mouser.fi/ProductDetail/BI-Technologies-TT-Electronics/EN12-HS22AF20/?qs=sGAEpiMZZMsWp46O%252bq11WbGEHbnJMcmQ6Nyfvf5pvPk%3d) | [datasheet](http://www.mouser.com/ds/2/414/en12-19593.pdf)
 * new schottky | [BAT54SLT1G](http://www.mouser.fi/ProductDetail/ON-Semiconductor/BAT54SLT1G/?qs=sGAEpiMZZMtQ8nqTKtFS%2fCKUxMvjsmGzmkUbaMfK3Po%3d) | [datasheet](http://www.mouser.com/ds/2/308/BAT54SLT1-D-103997.pdf)
 * 10µF ceramic all-around | [GRM21BR61E106KA73L](http://www.mouser.fi/ProductDetail/Murata-Electronics/GRM21BR61E106KA73L/?qs=sGAEpiMZZMvsSlwiRhF8qny1bmECFFDfjkSsBSZ6lqI%3d) | [datasheet](http://www.mouser.com/ds/2/281/c02e-2905.pdf)
+* P-channel mosfet | [BSS84](http://www.mouser.fi/ProductDetail/Infineon-Technologies/BSS84PH6433XTMA1/?qs=sGAEpiMZZMshyDBzk1%2fWi11N4aCAhPqHIXRjbjrtKOs%3d) | [datasheet](www.mouser.com/ds/2/196/BSS84P_Rev2.7[1]-253492.pdf)
 
 * dummy | [part-no]() | [datasheet]()
