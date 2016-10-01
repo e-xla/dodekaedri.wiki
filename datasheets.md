@@ -31,5 +31,6 @@ TCMBD914
 
 * 100 µH inductor for PSU | [ASPI-4030S-101M-T](http://www.mouser.fi/ProductDetail/ABRACON/ASPI-4030S-101M-T/?qs=sGAEpiMZZMsg%252by3WlYCkU2vsZPp70J0a17gKGh%252bzufQ%3d) | [datasheet](http://www.mouser.com/ds/2/3/ASPI-4030S-253675.pdf)
 * 470 µH inductor for IF filters | [LB2518T471K](http://www.mouser.fi/search/ProductDetail.aspx?R=0virtualkey0virtualkeyLB2518T471K) | [datasheet](http://www.mouser.com/ds/2/396/wound01_e-2347.pdf)
+* push button | [LL3301DF065QJ](http://www.mouser.fi/ProductDetail/E-Switch/LL3301DF065QJ/?qs=sGAEpiMZZMvxtGF7dlGNpqqmTFthXBmf2IHkMbm6UkQ%3d) | [datasheet](http://www.mouser.com/ds/2/140/P010454B-267753.pdf)
 
 * dummy | [part-no]() | [datasheet]()
