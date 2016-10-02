@@ -40,6 +40,14 @@ TCMBD914
 * 10R | [AS08J10R0ET](http://www.mouser.fi/ProductDetail/Ohmite/AS08J10R0ET/?qs=sGAEpiMZZMtlubZbdhIBIMsVZijOc%2fcIrB5b4qTJc84%3d) | [datasheet](http://www.mouser.com/ds/2/303/ohmite_res_as_smd-736694.pdf)
 * 10k | [AS08J1002ET](http://www.mouser.fi/ProductDetail/Ohmite/AS08J1002ET/?qs=sGAEpiMZZMtlubZbdhIBIMsVZijOc%2fcIoweVsdQLa5U%3d) | [datasheet](http://www.mouser.com/ds/2/303/ohmite_res_as_smd-736694.pdf)
 * 24k9 | [CRCW080524K9FKEA](http://www.mouser.fi/ProductDetail/Vishay-Dale/CRCW080524K9FKEA/?qs=sGAEpiMZZMtlubZbdhIBIN9UmztvnrPaqrzgj6qW4FE%3d) | [datasheet](http://www.mouser.com/ds/2/427/dcrcwe3-109170.pdf)
-* 
+* 33k | [ERJ-6ENF3302V](http://www.mouser.fi/ProductDetail/Panasonic/ERJ-6ENF3302V/?qs=sGAEpiMZZMtlubZbdhIBIDkNbKahCB4%252bCM9nDP1Tlbc%3d) | [datasheet](http://www.mouser.com/ds/2/315/AOA0000C86-911473.pdf)
+* 47k | [ESR10EZPJ473](http://www.mouser.fi/ProductDetail/ROHM-Semiconductor/ESR10EZPJ473/?qs=sGAEpiMZZMtlubZbdhIBIGrVcSH3vih4F%2fBWpXgbJco%3d) | [datasheet](http://www.mouser.com/ds/2/348/esr-951861.pdf)
+* 4k99 | [CRCW08054K99FKEA](http://www.mouser.fi/ProductDetail/Vishay-Dale/CRCW08054K99FKEA/?qs=sGAEpiMZZMtlubZbdhIBIGv9EycWg%2fv4cTBvZ6idSDY%3d) | [datasheet](http://www.mouser.com/ds/2/427/dcrcwe3-109170.pdf)
+* 50R | [CRCW080550R0FKTA](http://www.mouser.fi/ProductDetail/Vishay/CRCW080550R0FKTA/?qs=aRXG1QX2Yl9J6LSLM7CpJQ%3d%3d) | [datasheet](http://www.mouser.com/ds/2/427/dcrcw-72725.pdf)
+* 680R | [ESR10EZPJ681](http://www.mouser.fi/ProductDetail/ROHM-Semiconductor/ESR10EZPJ681/?qs=sGAEpiMZZMtlubZbdhIBIGrVcSH3vih4iFzJ8d%2fMqkg%3d) | [datasheet](http://www.mouser.com/ds/2/348/esr-951861.pdf)
+* 7k87 | [CRCW08057K87FKEA](http://www.mouser.fi/ProductDetail/Vishay-Dale/CRCW08057K87FKEA/?qs=sGAEpiMZZMtlubZbdhIBIJNnnJZJ7Q1%252bQr7hJuP6klc%3d) | [datasheet](http://www.mouser.com/ds/2/427/dcrcwe3-109170.pdf)
+* 1k | [AS08J1001ET](http://www.mouser.fi/ProductDetail/Ohmite/AS08J1001ET/?qs=sGAEpiMZZMtlubZbdhIBIMsVZijOc%2fcI0xONL0UezJE%3d) | [datasheet](http://www.mouser.com/ds/2/303/ohmite_res_as_smd-736694.pdf)
+
+
 
 * dummy | [part-no]() | [datasheet]()
