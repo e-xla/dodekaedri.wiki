@@ -52,6 +52,7 @@ TCMBD914
 * 10nF | [CC0805JRX7R0BB103](http://www.mouser.fi/ProductDetail/Yageo/CC0805JRX7R0BB103/?qs=5q%252bqlK8CmJQk%2fCHACm6%2fkQ%3d%3d) | [datasheet](http://www.mouser.com/ds/2/447/UPY-GPHC_X7R_6.3V-to-50V-v12-709413.pdf)
 * 1nF | [08053F102K4T2A](http://www.mouser.fi/ProductDetail/AVX/08053F102K4T2A/?qs=sGAEpiMZZMs0AnBnWHyRQLdZmHBztYFC%2f8NUDVqJmWhxmSPk3oXULQ%3d%3d) | [datasheet](http://www.mouser.com/ds/2/40/HighTempX8RX8L-777046.pdf)
 * 330pF | [C0805C331J5GACTU](http://www.mouser.fi/ProductDetail/Kemet/C0805C331J5GACTU/?qs=sGAEpiMZZMs0AnBnWHyRQDFFXrMS8epKbfzD2ta%2feLA%3d) | [datasheet](http://www.mouser.com/ds/2/212/KEM_C1003_C0G_SMD-356956.pdf)
+* 3nF | [GRM216R71H302JA01D](http://www.mouser.fi/ProductDetail/Murata-Electronics/GRM216R71H302JA01D/?qs=sGAEpiMZZMs0AnBnWHyRQK%2fIskrkjrHOF3njMP1yf5M%3d) | [datasheet](http://www.mouser.com/ds/2/281/c02e-2905.pdf)
 *
 
 
