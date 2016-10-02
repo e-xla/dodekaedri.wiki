@@ -56,6 +56,7 @@ TCMBD914
 * 68nF mouser don't supply :(
 * 6n8 | [08051C682KAT2A](http://www.mouser.fi/ProductDetail/AVX/08051C682KAT2A/?qs=sGAEpiMZZMs0AnBnWHyRQCGo%2fy81fQUUWqMC96QhyJs%3d) | [datasheet](http://www.mouser.com/ds/2/40/X7RDielectric-777024.pdf)
 * 10µH | [MLZ2012N100L](http://www.mouser.fi/ProductDetail/TDK/MLZ2012N100L/?qs=sGAEpiMZZMsg%252by3WlYCkUxULy5EXuT33zQWWbOu0YZs%3d) | [datasheet](http://www.mouser.com/ds/2/400/nductor_commercial_decoupling_mlz2012_en-918301.pdf)
+* 1.8v opamp | [MCP6L02T-E/SN](http://www.mouser.fi/ProductDetail/Microchip-Technology/MCP6L02T-E-SN/?qs=sGAEpiMZZMsprRPEdcYqIohHm5pSoW4S) | [datasheet](http://www.mouser.com/ds/2/268/22140a-71218.pdf)
 
 
 
