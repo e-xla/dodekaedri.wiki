@@ -53,7 +53,9 @@ TCMBD914
 * 1nF | [08053F102K4T2A](http://www.mouser.fi/ProductDetail/AVX/08053F102K4T2A/?qs=sGAEpiMZZMs0AnBnWHyRQLdZmHBztYFC%2f8NUDVqJmWhxmSPk3oXULQ%3d%3d) | [datasheet](http://www.mouser.com/ds/2/40/HighTempX8RX8L-777046.pdf)
 * 330pF | [C0805C331J5GACTU](http://www.mouser.fi/ProductDetail/Kemet/C0805C331J5GACTU/?qs=sGAEpiMZZMs0AnBnWHyRQDFFXrMS8epKbfzD2ta%2feLA%3d) | [datasheet](http://www.mouser.com/ds/2/212/KEM_C1003_C0G_SMD-356956.pdf)
 * 3nF | [GRM216R71H302JA01D](http://www.mouser.fi/ProductDetail/Murata-Electronics/GRM216R71H302JA01D/?qs=sGAEpiMZZMs0AnBnWHyRQK%2fIskrkjrHOF3njMP1yf5M%3d) | [datasheet](http://www.mouser.com/ds/2/281/c02e-2905.pdf)
-*
+* 68nF mouser don't supply :(
+* 6n8 | [08051C682KAT2A](http://www.mouser.fi/ProductDetail/AVX/08051C682KAT2A/?qs=sGAEpiMZZMs0AnBnWHyRQCGo%2fy81fQUUWqMC96QhyJs%3d) | [datasheet](http://www.mouser.com/ds/2/40/X7RDielectric-777024.pdf)
+
 
 
 
