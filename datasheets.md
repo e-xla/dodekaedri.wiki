@@ -33,5 +33,8 @@ TCMBD914
 * 470 µH inductor for IF filters | [LB2518T471K](http://www.mouser.fi/search/ProductDetail.aspx?R=0virtualkey0virtualkeyLB2518T471K) | [datasheet](http://www.mouser.com/ds/2/396/wound01_e-2347.pdf)
 * push button | [LL3301DF065QJ](http://www.mouser.fi/ProductDetail/E-Switch/LL3301DF065QJ/?qs=sGAEpiMZZMvxtGF7dlGNpqqmTFthXBmf2IHkMbm6UkQ%3d) | [datasheet](http://www.mouser.com/ds/2/140/P010454B-267753.pdf)
 * BNC connector | [112416](http://www.mouser.fi/ProductDetail/Amphenol-RF/112416/?qs=sGAEpiMZZMuLQf%252bEuFsOrjqedbXhavPY2w5AATFn%2fWc%3d) | [datasheet](http://www.mouser.com/ds/2/18/112416-713733.pdf)
+* BCP56 | [BCP56](http://www.mouser.fi/ProductDetail/NXP-Semiconductors/BCP56115/?qs=sGAEpiMZZMvKM5ialpXrmuP7RgrOS%2fBe) | [datasheet](http://www.mouser.com/ds/2/302/BCP56_BCX56_BC56PA-840626.pdf)
+* transformer for mixers | [ETC4-1-2TR](http://www.mouser.fi/ProductDetail/MACOM/ETC4-1-2TR/?qs=zQS7eqYV0KQWFRSCtmGkFA%3d%3d) / [partco](http://www.partco.biz/verkkokauppa/product_info.php?products_id=3741) | [datasheet](http://www.mouser.com/ds/2/249/ETC4-1-2TR__FW-959221.pdf)
+* IRL510 (PA) | [IRL510](http://www.mouser.fi/ProductDetail/Vishay-Semiconductors/IRL510PBF/?qs=sGAEpiMZZMshyDBzk1%2fWi1F3z9PgzPBnDetAusVMMI8%3d) | [datasheet](http://www.mouser.com/ds/2/427/91297-103406.pdf)
 
 * dummy | [part-no]() | [datasheet]()
