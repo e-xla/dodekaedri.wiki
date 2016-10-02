@@ -35,6 +35,8 @@ TCMBD914
 * IRL510 (PA) | [IRL510](http://www.mouser.fi/ProductDetail/Vishay-Semiconductors/IRL510PBF/?qs=sGAEpiMZZMshyDBzk1%2fWi1F3z9PgzPBnDetAusVMMI8%3d) | [datasheet](http://www.mouser.com/ds/2/427/91297-103406.pdf)
 * external tangent terminal | [1985920](http://www.mouser.fi/ProductDetail/Phoenix-Contact/1985920/?qs=sGAEpiMZZMvZTcaMAxB2AKJ8wpDgQJg5Plqftj0fHO0%3d) | [datasheet](http://www.mouser.com/ds/2/324/ItemDetail_1985920-920262.pdf)
 * 0R1 | [73L3R10J](http://www.mouser.fi/ProductDetail/CTS-Electronic-Components/73L3R10J/?qs=sGAEpiMZZMtlubZbdhIBII1XFqDdukOvFINJ4CXOzPk%3d) | [datasheet](http://www.mouser.com/ds/2/96/008-0337-0-786285.pdf)
+* 100R | [AS08J1000ET](http://www.mouser.fi/ProductDetail/Ohmite/AS08J1000ET/?qs=sGAEpiMZZMtlubZbdhIBIMsVZijOc%2fcI%2fZcq4FT0w8Q%3d) | [datasheet](http://www.mouser.com/ds/2/303/ohmite_res_as_smd-736694.pdf)
+* 100k | [AS08J1003ET](http://www.mouser.fi/ProductDetail/Ohmite/AS08J1003ET/?qs=sGAEpiMZZMtlubZbdhIBIMsVZijOc%2fcIj0vwaEmL2y0%3d) | [datasheet](http://www.mouser.com/ds/2/303/ohmite_res_as_smd-736694.pdf)
 
 
 * dummy | [part-no]() | [datasheet]()
