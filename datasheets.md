@@ -34,6 +34,7 @@ TCMBD914
 * transformer for mixers | [ETC4-1-2TR](http://www.mouser.fi/ProductDetail/MACOM/ETC4-1-2TR/?qs=zQS7eqYV0KQWFRSCtmGkFA%3d%3d) / [partco](http://www.partco.biz/verkkokauppa/product_info.php?products_id=3741) | [datasheet](http://www.mouser.com/ds/2/249/ETC4-1-2TR__FW-959221.pdf)
 * IRL510 (PA) | [IRL510](http://www.mouser.fi/ProductDetail/Vishay-Semiconductors/IRL510PBF/?qs=sGAEpiMZZMshyDBzk1%2fWi1F3z9PgzPBnDetAusVMMI8%3d) | [datasheet](http://www.mouser.com/ds/2/427/91297-103406.pdf)
 * external tangent terminal | [1985920](http://www.mouser.fi/ProductDetail/Phoenix-Contact/1985920/?qs=sGAEpiMZZMvZTcaMAxB2AKJ8wpDgQJg5Plqftj0fHO0%3d) | [datasheet](http://www.mouser.com/ds/2/324/ItemDetail_1985920-920262.pdf)
+* 0R1 | [73L3R10J](http://www.mouser.fi/ProductDetail/CTS-Electronic-Components/73L3R10J/?qs=sGAEpiMZZMtlubZbdhIBII1XFqDdukOvFINJ4CXOzPk%3d) | [datasheet](http://www.mouser.com/ds/2/96/008-0337-0-786285.pdf)
 
 
 * dummy | [part-no]() | [datasheet]()
