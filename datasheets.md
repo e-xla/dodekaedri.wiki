@@ -37,6 +37,9 @@ TCMBD914
 * 0R1 | [73L3R10J](http://www.mouser.fi/ProductDetail/CTS-Electronic-Components/73L3R10J/?qs=sGAEpiMZZMtlubZbdhIBII1XFqDdukOvFINJ4CXOzPk%3d) | [datasheet](http://www.mouser.com/ds/2/96/008-0337-0-786285.pdf)
 * 100R | [AS08J1000ET](http://www.mouser.fi/ProductDetail/Ohmite/AS08J1000ET/?qs=sGAEpiMZZMtlubZbdhIBIMsVZijOc%2fcI%2fZcq4FT0w8Q%3d) | [datasheet](http://www.mouser.com/ds/2/303/ohmite_res_as_smd-736694.pdf)
 * 100k | [AS08J1003ET](http://www.mouser.fi/ProductDetail/Ohmite/AS08J1003ET/?qs=sGAEpiMZZMtlubZbdhIBIMsVZijOc%2fcIj0vwaEmL2y0%3d) | [datasheet](http://www.mouser.com/ds/2/303/ohmite_res_as_smd-736694.pdf)
-
+* 10R | [AS08J10R0ET](http://www.mouser.fi/ProductDetail/Ohmite/AS08J10R0ET/?qs=sGAEpiMZZMtlubZbdhIBIMsVZijOc%2fcIrB5b4qTJc84%3d) | [datasheet](http://www.mouser.com/ds/2/303/ohmite_res_as_smd-736694.pdf)
+* 10k | [AS08J1002ET](http://www.mouser.fi/ProductDetail/Ohmite/AS08J1002ET/?qs=sGAEpiMZZMtlubZbdhIBIMsVZijOc%2fcIoweVsdQLa5U%3d) | [datasheet](http://www.mouser.com/ds/2/303/ohmite_res_as_smd-736694.pdf)
+* 24k9 | [CRCW080524K9FKEA](http://www.mouser.fi/ProductDetail/Vishay-Dale/CRCW080524K9FKEA/?qs=sGAEpiMZZMtlubZbdhIBIN9UmztvnrPaqrzgj6qW4FE%3d) | [datasheet](http://www.mouser.com/ds/2/427/dcrcwe3-109170.pdf)
+* 
 
 * dummy | [part-no]() | [datasheet]()
