@@ -23,12 +23,9 @@ TCMBD914
 ](http://www.mouser.fi/ProductDetail/Rectron/TCMBD914/?qs=sGAEpiMZZMtbRapU8LlZD2YKoVmk0WCfh4KTCun0Alc%3d) | [datasheet](http://www.mouser.com/ds/2/345/CMBD914-208730.pdf)
 * PIN diode | [BAP65-02](http://www.mouser.fi/ProductDetail/NXP-Semiconductors/BAP65-02115/?qs=sGAEpiMZZMtbRapU8LlZD84rEzm%252bElLd%252bKuE1zOaRtw%3d) | [datasheet](http://www.mouser.com/ds/2/302/BAP65-02-840089.pdf)
 * LED | [HSMH-C170](http://www.mouser.fi/ProductDetail/Broadcom-Avago/HSMH-C170/?qs=sGAEpiMZZMsx4%2fFVpd5sGchkU42qcO2H) | [datasheet](http://www.mouser.com/ds/2/678/V02-0551EN-DS-HSMx-Cxxx-05Mar2012-908910.pdf)
-
-
 * 10µF ceramic all-around | [GRM21BR61E106KA73L](http://www.mouser.fi/ProductDetail/Murata-Electronics/GRM21BR61E106KA73L/?qs=sGAEpiMZZMvsSlwiRhF8qny1bmECFFDfjkSsBSZ6lqI%3d) | [datasheet](http://www.mouser.com/ds/2/281/c02e-2905.pdf)
 * P-channel mosfet | [BSS84](http://www.mouser.fi/ProductDetail/Infineon-Technologies/BSS84PH6433XTMA1/?qs=sGAEpiMZZMshyDBzk1%2fWi11N4aCAhPqHIXRjbjrtKOs%3d) | [datasheet](http://www.mouser.com/ds/2/196/BSS84P_Rev2.7[1]-253492.pdf)
 * power connector | [PJ-002A](http://www.mouser.fi/ProductDetail/CUI/PJ-002A/?qs=sGAEpiMZZMtnOp%252bbbqA009lE0K0K%252bPZG2QVJBnTYzD7iI5phK0TG6w%3d%3d) | [datasheet](http://www.mouser.com/ds/2/670/pj-002a-515880.pdf)
-
 * 100 µH inductor for PSU | [ASPI-4030S-101M-T](http://www.mouser.fi/ProductDetail/ABRACON/ASPI-4030S-101M-T/?qs=sGAEpiMZZMsg%252by3WlYCkU2vsZPp70J0a17gKGh%252bzufQ%3d) | [datasheet](http://www.mouser.com/ds/2/3/ASPI-4030S-253675.pdf)
 * 470 µH inductor for IF filters | [LB2518T471K](http://www.mouser.fi/search/ProductDetail.aspx?R=0virtualkey0virtualkeyLB2518T471K) | [datasheet](http://www.mouser.com/ds/2/396/wound01_e-2347.pdf)
 * push button | [LL3301DF065QJ](http://www.mouser.fi/ProductDetail/E-Switch/LL3301DF065QJ/?qs=sGAEpiMZZMvxtGF7dlGNpqqmTFthXBmf2IHkMbm6UkQ%3d) | [datasheet](http://www.mouser.com/ds/2/140/P010454B-267753.pdf)
@@ -36,5 +33,7 @@ TCMBD914
 * BCP56 | [BCP56](http://www.mouser.fi/ProductDetail/NXP-Semiconductors/BCP56115/?qs=sGAEpiMZZMvKM5ialpXrmuP7RgrOS%2fBe) | [datasheet](http://www.mouser.com/ds/2/302/BCP56_BCX56_BC56PA-840626.pdf)
 * transformer for mixers | [ETC4-1-2TR](http://www.mouser.fi/ProductDetail/MACOM/ETC4-1-2TR/?qs=zQS7eqYV0KQWFRSCtmGkFA%3d%3d) / [partco](http://www.partco.biz/verkkokauppa/product_info.php?products_id=3741) | [datasheet](http://www.mouser.com/ds/2/249/ETC4-1-2TR__FW-959221.pdf)
 * IRL510 (PA) | [IRL510](http://www.mouser.fi/ProductDetail/Vishay-Semiconductors/IRL510PBF/?qs=sGAEpiMZZMshyDBzk1%2fWi1F3z9PgzPBnDetAusVMMI8%3d) | [datasheet](http://www.mouser.com/ds/2/427/91297-103406.pdf)
+* external tangent terminal | [1985920](http://www.mouser.fi/ProductDetail/Phoenix-Contact/1985920/?qs=sGAEpiMZZMvZTcaMAxB2AKJ8wpDgQJg5Plqftj0fHO0%3d) | [datasheet](http://www.mouser.com/ds/2/324/ItemDetail_1985920-920262.pdf)
+
 
 * dummy | [part-no]() | [datasheet]()
