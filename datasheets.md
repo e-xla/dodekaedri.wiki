@@ -55,6 +55,7 @@ TCMBD914
 * 3nF | [GRM216R71H302JA01D](http://www.mouser.fi/ProductDetail/Murata-Electronics/GRM216R71H302JA01D/?qs=sGAEpiMZZMs0AnBnWHyRQK%2fIskrkjrHOF3njMP1yf5M%3d) | [datasheet](http://www.mouser.com/ds/2/281/c02e-2905.pdf)
 * 68nF mouser don't supply :(
 * 6n8 | [08051C682KAT2A](http://www.mouser.fi/ProductDetail/AVX/08051C682KAT2A/?qs=sGAEpiMZZMs0AnBnWHyRQCGo%2fy81fQUUWqMC96QhyJs%3d) | [datasheet](http://www.mouser.com/ds/2/40/X7RDielectric-777024.pdf)
+* 10µH | [MLZ2012N100L](http://www.mouser.fi/ProductDetail/TDK/MLZ2012N100L/?qs=sGAEpiMZZMsg%252by3WlYCkUxULy5EXuT33zQWWbOu0YZs%3d) | [datasheet](http://www.mouser.com/ds/2/400/nductor_commercial_decoupling_mlz2012_en-918301.pdf)
 
 
 
