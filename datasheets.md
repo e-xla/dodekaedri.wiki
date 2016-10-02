@@ -47,6 +47,12 @@ TCMBD914
 * 680R | [ESR10EZPJ681](http://www.mouser.fi/ProductDetail/ROHM-Semiconductor/ESR10EZPJ681/?qs=sGAEpiMZZMtlubZbdhIBIGrVcSH3vih4iFzJ8d%2fMqkg%3d) | [datasheet](http://www.mouser.com/ds/2/348/esr-951861.pdf)
 * 7k87 | [CRCW08057K87FKEA](http://www.mouser.fi/ProductDetail/Vishay-Dale/CRCW08057K87FKEA/?qs=sGAEpiMZZMtlubZbdhIBIJNnnJZJ7Q1%252bQr7hJuP6klc%3d) | [datasheet](http://www.mouser.com/ds/2/427/dcrcwe3-109170.pdf)
 * 1k | [AS08J1001ET](http://www.mouser.fi/ProductDetail/Ohmite/AS08J1001ET/?qs=sGAEpiMZZMtlubZbdhIBIMsVZijOc%2fcI0xONL0UezJE%3d) | [datasheet](http://www.mouser.com/ds/2/303/ohmite_res_as_smd-736694.pdf)
+* 100nF !!0603!! | [VJ0603Y104KCXAC](http://www.mouser.fi/ProductDetail/Vishay-Vitramon/VJ0603Y104KCXAC/?qs=sGAEpiMZZMsh%252b1woXyUXj1jBoXWXNO%252bHRQGFUNbTgro%3d) | [datasheet](http://www.mouser.com/ds/2/427/nonmagneticirrefsold-760928.pdf)
+* 100pF | [885012207027](http://www.mouser.fi/ProductDetail/Wurth-Electronics/885012207027/?qs=sGAEpiMZZMs0AnBnWHyRQEGbLOF2VP1iPFE0Y9pQgLX8WyZoqsdcKw%3d%3d) | [datasheet](http://www.mouser.com/ds/2/445/885012207027-554519.pdf)
+* 10nF | [CC0805JRX7R0BB103](http://www.mouser.fi/ProductDetail/Yageo/CC0805JRX7R0BB103/?qs=5q%252bqlK8CmJQk%2fCHACm6%2fkQ%3d%3d) | [datasheet](http://www.mouser.com/ds/2/447/UPY-GPHC_X7R_6.3V-to-50V-v12-709413.pdf)
+* 1nF | [08053F102K4T2A](http://www.mouser.fi/ProductDetail/AVX/08053F102K4T2A/?qs=sGAEpiMZZMs0AnBnWHyRQLdZmHBztYFC%2f8NUDVqJmWhxmSPk3oXULQ%3d%3d) | [datasheet](http://www.mouser.com/ds/2/40/HighTempX8RX8L-777046.pdf)
+* 330pF | [C0805C331J5GACTU](http://www.mouser.fi/ProductDetail/Kemet/C0805C331J5GACTU/?qs=sGAEpiMZZMs0AnBnWHyRQDFFXrMS8epKbfzD2ta%2feLA%3d) | [datasheet](http://www.mouser.com/ds/2/212/KEM_C1003_C0G_SMD-356956.pdf)
+*
 
 
 
